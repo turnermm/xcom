@@ -1,4 +1,13 @@
 <?php
-$lang['inidir'] = 'Alternate directory for xcom.ini';
-$lang['textbox_size'] ='Size of Remote URL text box. Size is number of characters wide; this does not affect the number of characters that can be entered into the box.  You may need this to adjust for browser layout width.';
-$lang['local_url'] = 'Local IP address, e.g. http://192.168.0.5/dokuwiki.  Needed only for local saves where the the dokuwiki is accessed by a local alias instead of its IP address.';
+
+/**
+ * @license    GPL 2 (https://www.gnu.org/licenses/gpl.html)
+ *
+ * @author risk managment <shari_ponce@hotmail.co.uk>
+ */
+$lang['inidir']                = 'I blog frequently and I seriously thank you for your information. Your article has truly peaked my interest.
+
+I\'m going to take a note of your website and keep checking for 
+new information about once a week. I subscribed to your Feed too.';
+$lang['textbox_size']          = 'https://limitlessv.com/development/pwa/';
+$lang['local_url']             = 'https://limitlessv.com/development/pwa/';
