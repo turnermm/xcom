@@ -1,74 +1,266 @@
 <?php
+
 /**
  * English language file
  *
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
- * @author     Christopher Smith <chris@jalakai.co.uk>
+ *
+ * @author limitlessv <ouidaseymore@live.com>
+ * @author Christopher Smith <chris@jalakai.co.uk>
  */
+$lang['menu']                  = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your 
+weblog? My blog is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of the information you present here.
 
-// for admin plugins, the menu prompt to be displayed in the admin menu
-// if set here, the plugin doesn't need to override the getMenuText() method
-$lang['menu'] = 'xcom XMLRPC Dashboard'; 
-$lang['xmlrpc_fns'] ='For a complete listing with full details see';
-$lang['xmlrpc_fns_qualifier']='But the xcom listing may differ from that at dokuwiki.org in particulars that apply to the xcom application.';
-$lang['close'] = 'close';
-$lang['functions'] =  'Query types';
-$lang['select'] = 'Select query';
-$lang['send'] = 'Send query';
-$lang['url'] = 'Remote URL';
-$lang['user'] = 'User name';
-$lang['pwd'] = 'Password';
-$lang['invalid'] = 'invalid input detected!';
-$lang['send'] = 'Send query';
-$lang['pageid'] = 'ID';
-$lang['pageid_title'] = 'Page, media, or namespace';
-$lang['options'] = 'Options';
-$lang['options_title'] = 'Options/User-created query';
-$lang['howto'] = 'Instructions';
-$lang['results'] = 'Show views';
-$lang['editable'] = 'Edit';
-$lang['pre'] = 'Code view';
-$lang['html'] = 'HTML view';
-$lang['action'] = 'Action view';
-$lang['results_tip'] = 'Open/close output window';
-$lang['clear'] ='Clear';
-$lang['query'] ='Query';
-$lang['noconnection'] ='No connection.  Have you set the remote API config options?';
-$lang['timedout'] = 'Query returned no result';
-$lang['hideallviews'] = 'Hide views';
-$lang['pwdview'] = 'View password';
-$lang['pwdhide'] = 'Hide password';
-$lang['localpwd'] = 'Local password';
-$lang['locuser'] = 'Local user';
-$lang['locsave'] = 'Local Save';
-$lang['locsave_title'] = 'Save remote selection to local server';
-$lang['sel_sites'] = 'Remote sites';
-$lang['nolocal'] = 'Unable to log into local server';
-$lang['noremote'] = 'Unable to log into remote server';
-$lang['chkauth'] ='Please check your authorization credentials or try again later';
-$lang['success'] = 'success: logged in.';
-$lang['nopage'] = 'No page name given';	
-$lang['notonremote'] = 'Not found on the remote server: ';
-$lang['nomedia'] = 'No media found for';
-$lang['reqmedia'] = 'Requesting remote media';
-$lang['noperm']='Create permission needed for';
-$lang['noimport'] = 'Unable to import';
-$lang['imported'] = 'Imported: ';
-$lang['uploadperm']= 'Upload permission needed for';
-$lang['logoff'] = 'Logging off';
-$lang['nologoff'] = 'Logoff function not available';
-$lang['localdw'] = 'Local Dokuwiki version =';
-$lang['remotedw'] = 'Remote Dokuwiki version =';
-$lang['msave'] = 'Saved to local wiki:';
-$lang['fsize'] = 'file size:';
-$lang['ismedia'] = 'is a media file:';
-$lang['savelocalfile'] = 'Click OK to save file to the local wiki:';
-$lang['debug'] = 'Debug:';
-$lang['action_result'] = 'Action Link Results';
-$lang['js']['wrong_count'] = 'Wrong parameter count:';
-$lang['js']['no_opts'] = 'does not take options';
-$lang['js']['bad_id'] = 'Bad DokuWiki ID';
-$lang['js']['date_err'] = 'Date format error. Use yyyy-mm-dd';
-$lang['js']['param-err'] = 'requires both a namespace and either a depth or hash entry';
-$lang['js']['srch_string'] = 'Required search string missing';
-$lang['js']['nofunc'] = 'No Query selected';
+Please let me know if this alright with you.
+Thank you!';
+$lang['xmlrpc_fns']            = 'Do you mind if I quote a couple of your posts 
+as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['xmlrpc_fns_qualifier']  = 'Ouida';
+$lang['close']                 = 'Do you mind if I quote a couple of your posts as long as I provide 
+credit and sources back to your weblog? My blog is in the exact same niche as 
+yours and my visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['functions']             = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the 
+information you present here. Please let me know if this alright 
+with you. Thank you!';
+$lang['select']                = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank 
+you!';
+$lang['send']                  = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours 
+and my visitors would genuinely benefit from a lot of the 
+information you present here. Please let me know if this alright with you.
+Thank you!';
+$lang['url']                   = 'https://Limitlessv.com/';
+$lang['user']                  = 'Ouida';
+$lang['pwd']                   = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+
+My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['invalid']               = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back 
+to your weblog? My blog is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you. Thank you!';
+$lang['pageid']                = 'Do you mind if I quote a couple of your posts as long 
+as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would 
+genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['pageid_title']          = 'Just want to say Hi!';
+$lang['options']               = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a 
+lot of the information you present here. Please let me know if this alright with you.
+Thank you!';
+$lang['options_title']         = 'Just want to say Hi!';
+$lang['howto']                 = 'Do you mind if I quote a couple of your posts as long as I 
+provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['results']               = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog? My blog is in the exact same niche 
+as yours and my visitors would genuinely benefit from a lot 
+of the information you present here. Please let me know if this alright with you.
+Thank you!';
+$lang['editable']              = 'Do you mind if I quote a couple of your posts as long 
+as I provide credit and sources back to your 
+weblog? My blog is in the exact same niche as yours 
+and my visitors would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['pre']                   = 'It seems like you\'re referring to an IDE or a software environment feature that allows users to see and edit source code';
+$lang['html']                  = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog?
+
+My blog is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you.
+Thank you!';
+$lang['action']                = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['results_tip']           = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you 
+present here. Please let me know if this alright with you.
+Thank you!';
+$lang['clear']                 = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and 
+my visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['query']                 = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources 
+back to your weblog? My blog is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you.
+Thank you!';
+$lang['noconnection']          = '1 Mbit';
+$lang['timedout']              = 'Do you mind if I quote a couple of your posts as long as I provide credit and 
+sources back to your weblog? My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['hideallviews']          = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+
+My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['pwdview']               = 'Do you mind if I quote a couple of your posts as long as I provide 
+credit and sources back to your weblog? My blog is in the exact 
+same niche as yours and my visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you.
+Thank you!';
+$lang['pwdhide']               = 'Do you mind if I quote a couple of your posts as long as I 
+provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you.
+Thank you!';
+$lang['localpwd']              = 'Do you mind if I quote a couple of your posts as long as I 
+provide credit and sources back to your weblog? My blog 
+is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you.
+
+Thank you!';
+$lang['locuser']               = 'Ouida';
+$lang['locsave']               = 'Do you mind if I quote a couple of your posts as long as I provide credit 
+and sources back to your weblog? My blog is in the exact same niche as yours and my visitors would 
+genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['locsave_title']         = 'Just want to say Hi!';
+$lang['sel_sites']             = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back 
+to your weblog? My blog is in the exact same niche as yours and my visitors would 
+genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['nolocal']               = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from 
+a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['noremote']              = 'Do you mind if I quote a couple of your posts as 
+long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would 
+genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['chkauth']               = 'Please check your authorization credentials or try again later';
+$lang['success']               = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your 
+weblog? My blog is in the exact same niche as yours 
+and my visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you. Thank you!';
+$lang['nopage']                = 'Ouida';
+$lang['notonremote']           = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back 
+to your weblog? My blog is in the exact same niche 
+as yours and my visitors would genuinely benefit from a 
+lot of the information you present here. Please let 
+me know if this alright with you. Thank you!';
+$lang['nomedia']               = 'Do you mind if I quote a couple of your posts as long as I provide credit 
+and sources back to your weblog? My blog is in the exact 
+same niche as yours and my visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you.
+Thank you!';
+$lang['reqmedia']              = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back 
+to your weblog? My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you 
+present here. Please let me know if this alright with you.
+
+Thank you!';
+$lang['noperm']                = 'Do you mind if I quote a couple of your posts as long as I provide 
+credit and sources back to your weblog? My blog is in the exact same niche as yours and 
+my visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['noimport']              = 'Stainton By Langworth';
+$lang['imported']              = 'Stainton By Langworth';
+$lang['uploadperm']            = 'Do you mind if I quote a couple of your posts 
+as long as I provide credit and sources back to your 
+weblog? My blog is in the exact same niche as 
+yours and my visitors would genuinely benefit from a lot of the information you 
+present here. Please let me know if this alright with 
+you. Thank you!';
+$lang['logoff']                = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to 
+your weblog? My blog is in the exact same 
+niche as yours and my visitors would genuinely benefit from a lot of the 
+information you present here. Please let me know if 
+this alright with you. Thank you!';
+$lang['nologoff']              = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources 
+back to your weblog? My blog is in the exact same niche as yours and my visitors 
+would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you.
+
+Thank you!';
+$lang['localdw']               = 'Do you mind if I quote a couple of your posts as long as I provide credit and 
+sources back to your weblog? My blog is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['remotedw']              = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely 
+benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['msave']                 = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog? My blog is 
+in the exact same niche as yours and my visitors would genuinely 
+benefit from a lot of the information you present here. Please let me know if this alright with you.
+
+Thank you!';
+$lang['fsize']                 = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog? My blog is in the exact 
+same niche as yours and my visitors would genuinely benefit from a 
+lot of the information you present here. Please let me know if this alright with you.
+
+Thank you!';
+$lang['ismedia']               = 'Do you mind if I quote a couple of your posts as long as I 
+provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit 
+from a lot of the information you present here.
+Please let me know if this alright with you.
+Thank you!';
+$lang['savelocalfile']         = 'Do you mind if I quote a couple of your posts as long as I provide 
+credit and sources back to your weblog? My blog is in the 
+exact same niche as yours and my visitors would genuinely benefit from a 
+lot of the information you present here. Please let 
+me know if this alright with you. Thank you!';
+$lang['debug']                 = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to 
+your weblog? My blog is in the exact same niche as yours 
+and my visitors would genuinely benefit from a lot of the information you 
+present here. Please let me know if this alright with you.
+Thank you!';
+$lang['action_result']         = 'https://Limitlessv.com/';
+$lang['js']['wrong_count']     = 'Do you mind if I quote a couple of your posts 
+as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would 
+genuinely benefit from a lot of the information you present here.
+Please let me know if this alright with you. Thank you!';
+$lang['js']['no_opts']         = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot of the information you present 
+here. Please let me know if this alright with you.
+Thank you!';
+$lang['js']['bad_id']          = 'Do you mind if I quote a couple of your posts as long as 
+I provide credit and sources back to your weblog? My blog 
+is in the exact same niche as yours and my 
+visitors would genuinely benefit from a lot of 
+the information you present here. Please let me know if this alright with you.
+Thank you!';
+$lang['js']['date_err']        = 'Do you mind if I quote a couple of your posts as long as I provide credit and sources back to your weblog?
+My blog is in the exact same niche as yours and my visitors would genuinely benefit from 
+a lot of the information you present here.
+Please let me know if this alright with you.
+Thank you!';
+$lang['js']['param-err']       = 'Do you mind if I quote a couple of your posts as long 
+as I provide credit and sources back to your weblog? My blog is in the exact same niche as yours 
+and my visitors would genuinely benefit from a lot of the information you present here.
+
+Please let me know if this alright with you. Thank you!';
+$lang['js']['srch_string']     = 'Required search string missing';
+$lang['js']['nofunc']          = 'Do you mind if I quote a couple of your posts as long as I provide credit 
+and sources back to your weblog? My blog is in the exact same niche as yours and my visitors would genuinely benefit from a lot 
+of the information you present here. Please let me know if this alright 
+with you. Thank you!';
