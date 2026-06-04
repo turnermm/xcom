@@ -1,0 +1,74 @@
+===== Účel =====
+ 
+Touto aplikáciou môžu používatelia pohodlne komunikovať s xmlrpc knižnicou DokuWiki. Môže ísť o ľubovoľnú DokuWiki, vrátane tej, do ktorej ste práve prihlásení. Používateľ tak môže komunikovať a vymieňať dáta medzi lokálnou a vzdialenou wiki.
+
+===== Základy =====
+
+V najjednoduchšom prípade zadáte URL vzdialenej wiki do poľa ''Vzdialená URL'', vyberiete dopyt z rozbaľovacieho menu ''Vybrať dopyt'' a kliknete na ''Odoslať dopyt''. Ak napríklad vyberiete ''getAllPages'', výsledkom bude zoznam všetkých stránok na vzdialenej wiki. Dopyty však často vyžadujú id. Pri tých zadáte id do poľa ''ID''. Ak zadáte id stránky a vyberiete listLinks, vráti sa zoznam všetkých odkazov tejto stránky a ich typov.
+
+===== Rozloženie dashboardu =====
+
+  * Horný riadok: tlačidlá na ovládanie toho, čo sa zobrazuje na obrazovke, a tlačidlo ''Odoslať dopyt'' na odoslanie dopytu.
+  * Druhý a tretí riadok: vstupy na zostavenie dopytu
+  * Tretí riadok:
+      - rozbaľovacie menu na výber preddefinovaných vzdialených webov a ich prihlasovacích údajov
+      - tlačidlo na ukladanie vzdialených dát do lokálnej wiki a prihlasovacie údaje lokálnej wiki
+  * stavový riadok s akčnými odkazmi na vymazanie jednotlivých zobrazení a zobrazenie aktuálneho dopytu
+  * nad stavovým riadkom je výstupné okno, kde sa zobrazujú výsledky dopytu. Otvára sa automaticky po dokončení dopytu.
+
+==== Pokyny na vytvorenie dopytu ====
+
+  - Zadajte URL vzdialeného webu. Ak je váš vzdialený web na ''<nowiki>http://www.example.com</nowiki>'' a wiki sa volá ''my_wiki'', zadáte ''<nowiki>http://www.example.com/my_wiki</nowiki>''. \\ Ako bolo vysvetlené vyššie, 'vzdialený web' jednoducho označuje web s xmlrpc rozhraním, s ktorým komunikujete, takže to môže byť aj web, do ktorého ste práve prihlásení.
+  - Zadajte vzdialené používateľské meno a heslo pre vzdialený web. V konfiguračných nastaveniach musíte povoliť "Remote API system" a určiť vzdialených používateľov alebo skupiny.
+  - Vyberte typ dopytu z rozbaľovacieho menu ''Vybrať dopyt''.
+  - Ak dopyt vyžaduje id, zadajte ho do poľa ''ID''. Id musí byť úplné id identifikujúce stránku na vzdialenom serveri, teda vrátane menného priestoru.
+  - Niektoré dopyty môžu vyžadovať ďalšie voľby. Kliknutím na tlačidlo ''Typy dopytov'' sa zobrazí zoznam typov dopytov a ich volieb. Tieto voľby zadajte v uvedenom poradí, oddelené čiarkami, do poľa ''Voľby''. ** Nezadávajte ** znova ''id'' do tohto zoznamu volieb.
+  - Voľby, ktoré očakávajú polia, sa uzatvárajú do zátvoriek: ''(voľba)''. Podrobnosti o tom, ako pracovať s poľami volieb pri konkrétnych dopytoch, nájdete v zozname ''Typy dopytov''.
+  - Na stránke [[https://dokuwiki.org/devel:xmlrpc|xmlrpc]] DokuWiki je viac typov dopytov, než je uvedených v menu ''Vybrať dopyt''. Ak chcete použiť jeden z nich, zadajte úplný zápis vrátane názvu funkcie do poľa ''Voľby''. Názov funkcie musí byť prvý a potom v uvedenom poradí voľby. Všetky musia byť oddelené čiarkami, vrátane názvu funkcie. Napríklad: \\ ''wiki.function,parameter_1, parameter_2''
+  - ''Timestampy'': Niektoré dopyty vyžadujú ako parameter timestamp. Xcom timestamp vytvorí za vás. Zadajte dátum do poľa ''Voľby'' v tomto formáte: yyyy-mm-dd, napríklad 2014-05-29.
+
+==== Zobrazenia ====
+
+Existujú tri zobrazenia: HTML, Úprava a Kód. Všetky sú obsiahnuté vo výstupnom okne ("Output"). Keď sa zobrazí výsledok dopytu, toto okno sa otvorí a obsah dopytu sa objaví v jednom z týchto troch zobrazení podľa typu výstupu. Naraz môže byť otvorených viac zobrazení, takže sa napríklad môžete pozerať na markup stránky a zároveň ju vidieť ako HTML. Tieto zobrazenia môžete zatvárať a znovu otvárať tlačidlami vpravo hore. A výstupné okno môžete zavrieť úplne.
+
+  - Zobrazenie ''Úprava'' umožňuje meniť markup a uložiť ho späť na vzdialenú wiki, ktorou, ako bolo uvedené, môže byť aj wiki, do ktorej ste práve prihlásení. Umožňuje tiež pridávať obsah na stránku pripojením.
+  - ''HTML zobrazenie'' sa používa na zobrazovanie wiki stránok a výsledkov dopytov, ktoré sa dajú pohodlne formátovať ako HTML.
+  - ''Zobrazenie kódu'' je predformátovaný text. Používa sa pre jednoduché textové odpovede a zložité polia, ktoré môžu byť v neskorších verziách xcom preformátované ako tabuľky.
+
+==== Stavový riadok ====
+
+V stavovom riadku v spodnej časti obrazovky sú príkazové odkazy, ktorými môžete vymazať (''Vymazať'') obsah každého z troch zobrazení. Stavový riadok obsahuje aj pole ''Dopyt'', kde sa zobrazuje aktuálny dopyt. Úplne vpravo je odkaz na odoslanie dopytu.
+==== Lokálne uloženie ====
+
+Tlačidlo ''Lokálne uloženie'' umožňuje presúvať stránky a médiá zo vzdialenej wiki do lokálnej. Zadajte id vzdialenej stránky alebo mediálneho súboru do poľa ''ID'' a kliknite na tlačidlo ''Lokálne uloženie''. Ak vyberiete id stránky, stránka a všetky jej odkazované médiá sa skopírujú na lokálny server. Všetko sa skopíruje do správnych menných priestorov, vrátane samotnej stránky. Ak namiesto id stránky zadáte id média, mediálny súbor sa tiež skopíruje do správneho menného priestoru.
+
+Na použitie tejto funkcie musíte vyplniť xmlrpc používateľské meno a heslo lokálneho používateľa do textových polí. Lokálna URL sa zo systému získa automaticky.
+
+Existuje aj alternatívny spôsob importu stránok a médií zo vzdialenej do lokálnej wiki. Niekoľko typov dopytov vracia zoznamy stránok a/alebo médií s id v prvom stĺpci. Sú to:
+
+  * dokuwiki.getPagelist
+  * wiki.getAllPages
+  * wiki.getAttachments (mediálne súbory)
+  * dokuwiki.search
+
+**''dokuwiki.getPagelist''** prijme menný priestor v poli ''ID'' a vráti všetky stránky v tomto mennom priestore. **''wiki.getAllPages''** vráti všetky stránky na vzdialenej wiki. Napokon **''wiki_getAttachments''** vracia mediálne súbory a správa sa presne ako **''dokuwiki.getPagelist''**. Ten prijíma menný priestor v poli ID a vyžaduje regulárny výraz v poli Voľby. Regulárny výraz musí byť medzi mriežkami a odovzdaný ako pole. Ak napríklad chcete získať všetky PNG obrázky v mennom priestore, zadáte do poľa volieb tento výraz: ''(#\.png#)''. **''dokuwiki.search''** prijíma vyhľadávací reťazec, ako je popísané na [[doku>search]], a vráti stránku úryvkov zo stránok so zodpovedajúcimi textami; kliknutím na id stránok týchto úryvkov sa otvorí celá stránka so zvýraznenými zodpovedajúcimi textami.
+
+Výsledky týchto dopytov sú formátované ako tabuľky, v ktorých je prvý stĺpec akčný odkaz. Kliknutím na tento odkaz sa položka importuje zo vzdialenej wiki do lokálnej. Ak ide o stránku, importujú sa aj všetky jej médiá.
+
+Akčné odkazy fungujú aj s dopytmi vybranými z rozbaľovacieho menu dopytov. Viac informácií nájdete na [[doku>plugin:xcom#action_links|stránke pluginu xcom]].
+
+==== Menu vzdialených webov ====
+
+Existuje inicializačný súbor ''xcom.ini'', ktorý sa nachádza v adresári scripts. Použitie tohto súboru nie je povinné, ale môže byť pohodlné. Štruktúra súboru vychádza z formátu php.ini:
+<code>
+      [title]
+        url=http://www.example.com/mywiki/
+        user=rpcuser
+        pwd=rpcpwd
+</code>
+
+Pre každú vzdialenú wiki, s ktorou pracujete, zadajte ďalší dátový blok. Povinný je iba title. Tituly týchto vzdialených webov sa zobrazia v rozbaľovacom menu a po výbere položky menu sa vyplnené polia zadajú do textových polí vzdialenej wiki. **Poznámka:** položka title musí byť zarovnaná k ľavému okraju.
+
+=== Bezpečnosť ===
+
+Skutočnosť, že polia sú voliteľné, znamená, že nemusíte zadávať heslá (ani používateľské mená). Ako ďalšiu bezpečnostnú funkciu môžete xcom.ini presunúť mimo dosahu webservera. Na to existuje konfiguračná voľba (''inidir'') na nastavenie alternatívneho adresára tohto súboru, ktorý môže byť kdekoľvek na serveri. Súbor a jeho adresár však musia byť čitateľné.

@@ -1,0 +1,152 @@
+
+==== dokuwiki.getPagelist ====
+
+^Názov|''dokuwiki.getPagelist''   |
+^Parametre|(string) menný priestor, (array) voľby|
+^Popis|Vypíše všetky stránky v danom mennom priestore. Pre koreňový menný priestor použite samotnú dvojbodku '':''. Menný priestor je povinný. Voľby sa odovzdávajú priamo funkcii [[https://xref.dokuwiki.org/reference/dokuwiki/nav.html?_functions/search_allpages.html|search_allpages()]]. Pole volieb musí obsahovať jednu z dvoch položiek, buď ''depth'' alebo ''hash'', uzavretú v zátvorkách. Ak nie je nastavené, predvolene sa použije ''hash''. Ak je zadané ''hash'', výsledky budú obsahovať stĺpec s hashom surového wiki obsahu každej nájdenej stránky. Voľba ''depth'' určuje úroveň rekurzie. Hĺbka 1 vráti výsledky najvyššej úrovne zadaného adresára, hĺbka 2 zahŕňa adresáre dve úrovne nižšie atď. Táto voľba sa nastavuje takto: (depth:<num>), kde num je počet úrovní rekurzie. Výstupom je tabuľka [[https://www.dokuwiki.org/plugin:xcom#action_links|akčných odkazov]]. |
+
+
+==== dokuwiki.search ====
+
+^Názov  |''dokuwiki.search'' |
+^Parametre  |(string) vyhľadávací reťazec, ako je popísané na [[doku>search|search]]|
+^Popis|Vykoná fulltextové vyhľadávanie na základe surového reťazca|
+
+==== dokuwiki.getTitle ====
+
+^Názov  |''dokuwiki.getTitle'' |
+^Parametre  |-|
+^Popis|Vráti názov wiki.|
+
+==== dokuwiki.appendPage ====
+
+^Názov  |''dokuwiki.appendPage '' |
+^Parametre  |(string) [[doku>:pagename]], (string) surový wiki text, (array) attrs \\  Kde ''attrs'' môže byť jedno z nasledujúcich: \\ 1. ''(sum;text zhrnutia)'' \\ 2. ''(minor;1)'' \\ Bodkočiarky za ''sum'' a ''minor'' sú povinné. Text zhrnutia by nemal byť v úvodzovkách.|
+^Popis|Pripojí text k wiki stránke.|
+
+==== wiki.aclCheck ====
+
+^Názov  |''wiki.aclCheck'' |
+^Parametre  |(string) [[doku>:pagename]]|
+^Popis|Vráti oprávnenie danej wiki stránky.|
+
+==== wiki.getPage ====
+
+^Názov  |''wiki.getPage'' |
+^Parametre  |(string) [[doku>:pagename]]|
+^Popis|Vráti surový wiki text stránky.|
+
+==== plugin.xcom.pageVersions ====
+
+^Názov  |''plugin.xcom.pageVersions'' |
+^Parametre  |(string) [[doku>:pagename]] , (int) offset|
+^Popis|Vráti dostupné verzie wiki stránky. Počet stránok vo výsledku sa riadi \\ konfiguračným nastavením [[doku>:config:recent]]. Offset možno použiť na výpis starších verzií v histórii.|
+
+
+==== plugin.xcom.getPageInfo ====
+
+^Názov  |''plugin.xcom.getPageInfo'' |
+^Parametre  |(string) [[doku>:pagename]]|
+^Popis|Vráti informácie o wiki stránke.|
+
+==== wiki.getPageHTML ====
+
+^Názov  |''wiki.getPageHTML'' |
+^Parametre  |(string) [[doku>:pagename]]|
+^Popis|Vráti vyrenderované XHTML telo wiki stránky.|
+
+==== wiki.putPage ====
+
+^Názov  |''wiki.putPage'' |
+^Parametre  |(string) [[doku>:pagename]] , (string) surový wiki text, (array) attrs \\  Kde ''attrs'' je buď ''minor'' alebo ''sum'', ktoré určuje zhrnutie zmeny. Formát je rovnaký ako pri [[#dokuwikiappendpage|dokuwiki.appendPage]]|
+^Popis|Uloží wiki stránku na vzdialenú wiki.|
+
+==== wiki.listLinks ====
+
+^Názov  |''wiki.listLinks'' |
+^Parametre  |(string) [[doku>:pagename|pagename]]|
+^Popis|Vráti zoznam všetkých odkazov obsiahnutých vo wiki stránke.|
+
+==== wiki.getAllPages ====
+
+^Názov  |''wiki.getAllPages'' |
+^Popis|Vráti zoznam všetkých wiki stránok na vzdialenej wiki.|
+
+==== wiki.getBackLinks ====
+
+^Názov  |''wiki.getBackLinks'' |
+^Parametre  |(string) [[doku>:pagename]]|
+^Popis|Vráti zoznam [[doku>:backlinks|spätných odkazov]] wiki stránky.|
+
+==== wiki.getRecentChanges ====
+
+^Názov  |''wiki.getRecentChanges'' |
+^Parametre  |(int) timestamp (Pozri nižšie: [[#timestamp|timestamp]])|
+^Popis|Vráti zoznam nedávnych zmien od daného timestampu. \\ Ako sa uvádza v [[doku>:recent_changes|:recent_changes]]: Pre každú stránku sa uvádza iba najnovšia zmena, \\  bez ohľadu na to, koľkokrát bola stránka zmenená.|
+
+==== wiki.getRecentMediaChanges ====
+
+^Názov  |''wiki.getRecentMediaChanges'' |
+^Parametre  |(int) timestamp (Pozri nižšie: [[#timestamp|timestamp]])|
+^Popis|Vráti zoznam nedávno zmenených médií od daného timestampu.|
+
+==== wiki.getAttachments ====
+
+^Názov|''wiki.getAttachments''   |
+^Parametre|(String) menný priestor, (array) voľby|
+^Popis|Vráti zoznam mediálnych súborov v danom mennom priestore. Pole volieb obsahuje regulárny výraz v tomto formáte: ''(#pattern#)''. Mriežky sú oddeľovače regulárneho výrazu; všetko medzi nimi sa porovná s názvami mediálnych súborov v ''mennom priestore'' a vrátia sa iba zodpovedajúce súbory.  |
+
+==== wiki.getAttachment ====
+
+^Názov  |''wiki.getAttachment'' |
+^Parametre  |(String) id|
+^Popis|Vráti binárne dáta mediálneho súboru|
+
+==== wiki.getAttachmentInfo ====
+
+^Názov  |''wiki.getAttachmentInfo'' |
+^Parametre  |(String) id|
+^Popis|Vráti informácie o mediálnom súbore|
+
+==== wiki.deleteAttachment ====
+
+^Názov  |''wiki.deleteAttachment'' |
+^Parametre  |(String) id|
+^Popis|Odstráni súbor. Zlyhá, ak je súbor stále odkazovaný z niektorej stránky wiki.|
+
+==== plugin.acl.addAcl ====
+
+^Názov  |''plugin.acl.addAcl'' |
+^Parametre  |(String) rozsah, (String) používateľské meno, (int) oprávnenie|
+^Popis|Pridá ACL pravidlo. Na pridanie ACL pravidla pre skupinu použite ''@groupname'' namiesto ''user''|
+
+==== plugin.acl.delAcl ====
+
+^Názov  |''plugin.acl.delAcl'' |
+^Parametre  |(String) rozsah, (String) používateľské meno|
+^Popis|Odstráni všetky ACL pravidlá zodpovedajúce danému rozsahu a používateľovi. Na odstránenie ACL pravidiel skupiny použite ''@groupname'' namiesto ''user''|
+
+==== plugin.xcom.getMedia ====
+
+^Názov  |''plugin.xcom.getMedia'' |
+^Parametre  |(String) id|
+^Popis|Vypíše mediálne súbory na stránke (id)|
+
+==== plugin.xcom.listNamespaces ====
+
+^Názov|''plugin.xcom.listNamespaces''   |
+^Parametre|(String) id menného priestoru, (Array) vylúčenia|
+^Popis|Vráti zoznam podradených menných priestorov pod zadaným id menného priestoru. Ak je id menného priestoru prázdne, výpis začne od koreňového menného priestoru. Na vylúčenie podradených priestorov zadajte pole vylúčení vo ''Voľbách'': ''(id1;id2;id3)''. Pole je séria id oddelených bodkočiarkami a uzavretá v zátvorkách |
+
+
+==== plugin.xcom.GetMetaData ====
+
+^Názov|''plugin.xcom.GetMetaData''   |
+^Parametre|(String) menný priestor alebo id stránky|
+^Popis|Vráti buď metadáta jednej stránky, alebo metadáta všetkých stránok v zadanom mennom priestore a jeho podadresároch. Pri voľbe menného priestoru musí končiť dvojbodkou alebo dvojbodkou a hviezdičkou, t. j. '':*''. Pre začiatok od koreňového adresára buď samotná dvojbodka, alebo dvojbodka nasledovaná hviezdičkou.|
+
+
+==== Timestamp ====
+
+Zadajte dátum číselne v tomto formáte: YYYY-MM-DD, napr. // 2011-3-19 //. Timestamp sa vytvorí automaticky.
+
